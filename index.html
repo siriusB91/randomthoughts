@@ -1,1 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1ff;--ink:#171a3d;--code:#2f46d8;--video:#c5285c;--write:#0b7563;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#14162e;--ink:#eef0ff;--code:#96a6ff;--video:#ff8db0;--write:#65d6bf;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:46rem;margin:auto;padding:4rem 1.5rem}
+h1{font-size:clamp(3rem,12vw,6rem);line-height:.95;font-weight:800;margin-bottom:1rem}
+section{margin-top:3.5rem;border-top:6px solid var(--c);padding-top:1rem}
+h2{color:var(--c);font-size:2rem}
+a{color:inherit;font-weight:600;text-underline-offset:.2em}
+ul{list-style:none;padding:0}
+li{padding:.8rem 0}
+footer{margin-top:4rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Your Name</h1>
+<p>I write code, make videos and publish articles. Here is some of my work.</p>
 
+<section style="--c:var(--code)">
+<h2>Code</h2>
+<ul>
+<li><a href="https://github.com/yourusername">Project name</a><br>One sentence on what it does.</li>
+<li><a href="https://github.com/yourusername">Another project</a><br>One sentence on what it does.</li>
+</ul>
+</section>
+
+<section style="--c:var(--video)">
+<h2>Videos</h2>
+<ul>
+<li><a href="https://youtube.com">Video title</a><br>What viewers will see.</li>
+</ul>
+</section>
+
+<section style="--c:var(--write)">
+<h2>Articles</h2>
+<ul>
+<li><a href="#">Article title</a><br>A short summary.</li>
+</ul>
+</section>
+
+<footer>Get in touch: <a href="mailto:you@example.com">you@example.com</a></footer>
+</main>
+</body>
+</html>
